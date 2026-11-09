@@ -1,33 +1,17 @@
 name: Bug report
-description: Report incorrect behavior with reproducible evidence.
-title: "bug: "
-labels: ["type:bug", "status:needs-source"]
+description: Report a problem.
 body:
   - type: textarea
-    id: summary
+    id: problem
     attributes:
-      label: Summary
-      description: Describe the observed incorrect behavior.
+      label: What happened?
+      description: Include the device or client and the source or app version.
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Reproduction Steps
-      description: Provide exact commands, inputs, hardware, or fixture names.
+      label: Steps and expected result
+      description: Do not include keys or recovery words.
     validations:
       required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: Expected Behavior
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: Evidence
-      description: Include logs, screenshots, serial output, APDU traces, or test output.
-    validations:
-      required: true
-

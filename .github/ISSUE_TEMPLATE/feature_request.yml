@@ -1,34 +1,9 @@
 name: Feature request
-description: Propose a scoped feature.
-title: "feat: "
-labels: ["type:feature", "status:ready"]
+description: Suggest a useful change.
 body:
   - type: textarea
-    id: problem
+    id: need
     attributes:
-      label: Problem
-      description: What concrete problem should this feature solve?
-    validations:
-      required: true
-  - type: textarea
-    id: proposal
-    attributes:
-      label: Proposal
-      description: Describe the intended behavior and acceptance criteria.
-    validations:
-      required: true
-  - type: dropdown
-    id: area
-    attributes:
-      label: Area
-      options:
-        - signer
-        - bridge
-        - protocols
-        - devices
-        - hardware
-        - board-sdk
-        - website
-        - project
+      label: What problem should this solve?
     validations:
       required: true
